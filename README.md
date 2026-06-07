@@ -89,3 +89,10 @@ Wrote 10 queries against 1.9M rows in PostgreSQL including:
 Source — Kaggle US Airlines Delay Dataset
 Records — 1,928,369 flights
 Year — 2008
+
+---
+
+## Updates
+- November 2025 — Project completed
+- Recent commits reflect code cleanup, improved
+  documentation and readability improvements
